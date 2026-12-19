@@ -39,7 +39,7 @@ Weekly materials for the 14-week course **Machine Learning in Economics and Fina
 
 | Week | Topic | Slides | Video | Code |
 |:--:|---|:--:|:--:|:--:|
-| 9 | Introduction to Colab and Python; pulling data from EVDS (CBRT) and FRED | — | — | — |
+| 9 | Introduction to Colab and Python; pulling data from FRED and EVDS (CBRT); checking a new series; reviewing AI-written code | [PDF](https://www.songurmehmet.com/assets/dersler/ml/Hafta09_Slaytlar.pdf) | No video · pre-class: [ML Lab, Module 0](https://mehmetsongur.github.io/ml-lab/?lang=tr) | [Notebook](code/Hafta09_Colab_ve_Veri_Cekme.ipynb) · [Colab](https://colab.research.google.com/github/mehmetsongur/Machine-Learning-in-Economics-and-Finance/blob/main/code/Hafta09_Colab_ve_Veri_Cekme.ipynb) |
 | 10 | Inflation forecasting: OLS and Lasso | — | — | — |
 | 11 | Credit risk: logistic regression, random forest and XGBoost; interpretation with SHAP | — | — | — |
 | 12 | Financial time series: exchange rate or BIST returns, time-based validation | — | — | — |
